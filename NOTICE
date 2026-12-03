@@ -1,0 +1,33 @@
+Eclipse Dark Theme for OpenIDEA
+Copyright (C) 2026 quenzvezda
+
+This plugin is a port of "Eclipse Dark Theme Color Scheme" for IntelliJ IDEA
+by Hannes Schneidermayer, licensed under the GNU General Public License,
+version 3 (see LICENSE):
+
+  https://github.com/schneidermayer/intellij-color-scheme-eclipse-dark-theme
+  commit 7902e6dfce689174c474229db7701e1ee6430efb (plugin version 1.5)
+
+The unmodified upstream scheme, plugin descriptor and README are kept in the
+source repository under upstream/ (they are not part of the plugin package).
+
+Modifications (2026-12-03, quenzvezda):
+  - Converted the IntelliJ colour scheme (colors/Eclipse Dark Theme.xml) to
+    OpenIDEA theme tokens (themes/eclipse-dark.scheme.json).
+  - Filled in the attributes the scheme inherits from its parent scheme,
+    IntelliJ's bundled Darcula, so it shows as it does in IntelliJ IDEA.
+  - Attributes OpenIDEA cannot show separately are merged or left out; see
+    docs/MAPPING.md.
+
+The Darcula colour values come from IntelliJ IDEA Community Edition
+(https://github.com/JetBrains/intellij-community), Copyright JetBrains s.r.o.,
+licensed under the Apache License, Version 2.0. The plugin layout follows the
+Harbor Night example theme of OpenIDEA (https://github.com/l0ng-ai/openidea),
+licensed under the Apache License, Version 2.0.
+
+This program is free software: you can redistribute it and/or modify it under
+the terms of the GNU General Public License version 3 as published by the Free
+Software Foundation. This program is distributed in the hope that it will be
+useful, but WITHOUT ANY WARRANTY; without even the implied warranty of
+MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU General Public
+License for more details.

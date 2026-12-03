@@ -1,0 +1,109 @@
+// Eclipse Dark Theme: editor colour scheme.
+//
+// Ported from "Eclipse Dark Theme.xml" by Hannes Schneidermayer
+// (https://github.com/schneidermayer/intellij-color-scheme-eclipse-dark-theme, commit 7902e6d), GPL-3.0.
+// Modified for OpenIDEA by quenzvezda, 2026-12-03: converted from IntelliJ .icls attributes to OpenIDEA tokens.
+//
+// Each value names its source:
+//   [E] the Eclipse Dark Theme scheme itself;
+//   [D] IntelliJ's bundled Darcula scheme, the upstream file's parent_scheme, for what the file leaves out.
+// Tokens not listed keep OpenIDEA's Islands Dark values (diagnostics, VCS and diff, search, ANSI colours).
+// docs/MAPPING.md lists every upstream attribute and what became of it.
+{
+  "name": "Eclipse Dark Theme",
+  "tokens": {
+    /* Editor surface */
+    "--fg-editor": "#a9b7c6", // [D] TEXT foreground
+    "--bg-editor": "#2b2b2b", // [D] TEXT background
+    "--bg-editor-gutter": "#2b2b2b", // [D] the new UI paints the gutter with the editor background
+    "--caret": "#bbbbbb", // [D] CARET_COLOR
+    "--bg-current-line": "#323232", // [D] CARET_ROW_COLOR
+    "--bg-editor-selection": "#214283", // [D] SELECTION_BACKGROUND
+    "--fg-line-number": "#606366", // [D] LINE_NUMBERS_COLOR
+    "--fg-line-number-current": "#a4a3a3", // [D] LINE_NUMBER_ON_CARET_ROW_COLOR
+    "--border-indent-guide": "#373737", // [D] INDENT_GUIDE
+    "--border-indent-guide-active": "#505050", // [D] SELECTED_INDENT_GUIDE
+    "--border-right-margin": "#4d4d4d", // [D] RIGHT_MARGIN_COLOR
+    "--border-method-separator": "#4d4d4d", // [D] METHOD_SEPARATORS_COLOR
+    "--fg-whitespace": "#606060", // [D] WHITESPACES
+    "--bg-matched-brace": "#3b514d", // [D] MATCHED_BRACE_ATTRIBUTES background
+    "--bg-fold-placeholder": "#3a3a3a", // [D] FOLDED_TEXT_ATTRIBUTES
+    "--fg-fold-placeholder": "#8c8c8c",
+    "--fg-inlay": "#787878", // [D] INLINE_PARAMETER_HINT
+    "--bg-inlay": "#3b3b3b",
+    "--fg-unused": "#72737a", // [D] NOT_USED_ELEMENT_ATTRIBUTES
+    "--bg-identifier-under-caret": "#26535a", // [E] IDENTIFIER_UNDER_CARET_ATTRIBUTES
+    "--fg-identifier-under-caret": "inherit",
+    "--bg-identifier-under-caret-write": "#26535a", // [E] WRITE_IDENTIFIER_UNDER_CARET_ATTRIBUTES
+    "--fg-identifier-under-caret-write": "inherit",
+
+    /* Keywords and literals */
+    "--syn-keyword": "#cc6c1d", // [E] DEFAULT_KEYWORD, bold
+    "--syn-keyword-bold": "var(--fw-code-bold, 700)",
+    "--syn-string": "#17c6a3", // [E] DEFAULT_STRING
+    "--syn-escape": "#cc6c1d", // [E] DEFAULT_VALID_STRING_ESCAPE (JAVA_VALID_STRING_ESCAPE #db771d has no own token)
+    "--syn-number": "#6897bb", // [D] DEFAULT_NUMBER
+
+    /* Comments */
+    "--syn-comment": "#808080", // [D] DEFAULT_LINE_COMMENT, DEFAULT_BLOCK_COMMENT
+    "--syn-comment-style": "normal",
+    "--syn-doc-comment": "#808080", // [E] DEFAULT_DOC_COMMENT, upright (OpenIDEA's default is italic)
+    "--syn-doc-comment-italic": "normal",
+    "--syn-docstring": "#808080", // Python docstrings fall back to DEFAULT_DOC_COMMENT
+    "--syn-doc-comment-tag": "#8e8070", // [E] DEFAULT_DOC_COMMENT_TAG, bold italic
+    "--syn-doc-comment-tag-bold": "var(--fw-code-bold, 700)",
+    "--syn-doc-comment-tag-italic": "italic",
+    "--syn-doc-comment-tag-effect": "none", // EFFECT_TYPE without EFFECT_COLOR: IntelliJ draws no underline
+    "--syn-doc-comment-tag-value": "#9a8c7c", // [E] DEFAULT_DOC_COMMENT_TAG_VALUE
+    "--syn-doc-markup": "#1e789b", // [E] DEFAULT_DOC_MARKUP
+    "--syn-doc-markup-bg": "transparent",
+    "--syn-todo": "#a8c023", // [D] TODO_DEFAULT_ATTRIBUTES, italic
+    "--syn-todo-italic": "italic",
+
+    /* Types */
+    "--syn-type": "#1290c3", // [E] DEFAULT_CLASS_NAME, CLASS_NAME_ATTRIBUTES
+    "--syn-java-interface": "#80f2f6", // [E] DEFAULT_INTERFACE_NAME
+    "--syn-javascript-interface": "#80f2f6", // [E] DEFAULT_INTERFACE_NAME (TS.INTERFACE falls back to it)
+    "--syn-java-abstract-class": "#3eabe6", // [E] ABSTRACT_CLASS_NAME_ATTRIBUTES
+    "--syn-java-enum": "#cc81ba", // [E] ENUM_NAME_ATTRIBUTES, italic
+    "--syn-java-enum-italic": "italic",
+    "--syn-java-type-parameter": "#bfa4a4", // [E] TYPE_PARAMETER_NAME_ATTRIBUTES
+
+    /* Functions */
+    "--syn-function": "#1eb540", // [E] DEFAULT_FUNCTION_DECLARATION
+    "--syn-function-call": "#a7ec21", // [E] DEFAULT_FUNCTION_CALL
+    "--syn-javascript-static-method": "#96ec3f", // [E] DEFAULT_STATIC_METHOD, italic (JS.STATIC_MEMBER_FUNCTION)
+
+    /* Variables and fields */
+    "--syn-variable": "#f2f250", // [E] DEFAULT_LOCAL_VARIABLE
+    "--syn-param": "#79abff", // [E] DEFAULT_PARAMETER
+    "--syn-global": "#a9b7c6", // DEFAULT_GLOBAL_VARIABLE falls back to DEFAULT_IDENTIFIER, which [E] sets to TEXT
+    "--syn-builtin": "#a9b7c6", // DEFAULT_PREDEFINED_SYMBOL falls back to DEFAULT_IDENTIFIER as well
+    "--syn-builtin-function": "#a7ec21", // library calls (push, seal) are function calls in IntelliJ
+    "--syn-builtin-type": "#1290c3", // library types (Object, Record) are class names in IntelliJ
+    "--syn-property": "#66e1f8", // [E] DEFAULT_INSTANCE_FIELD
+    // [E] DEFAULT_STATIC_FIELD is italic, STATIC_FINAL_FIELD_ATTRIBUTES bold italic. Language servers (jdtls)
+    // send both as static properties, so they share the bold italic of the far more common static finals.
+    "--syn-static-property": "#8ddaf8",
+    "--syn-static-property-bold": "var(--fw-code-bold, 700)",
+    "--syn-static-property-italic": "italic",
+    "--syn-constant": "#8ddaf8", // [E] STATIC_FINAL_FIELD_ATTRIBUTES, bold italic (Java enum constants, constants)
+    "--syn-constant-bold": "var(--fw-code-bold, 700)",
+    "--syn-constant-italic": "italic",
+
+    /* Metadata */
+    "--syn-annotation": "#a0a0a0", // [E] ANNOTATION_NAME_ATTRIBUTES, italic
+    "--syn-annotation-italic": "italic",
+    "--syn-decorator": "#a0a0a0",
+    "--syn-decorator-italic": "italic",
+
+    /* Punctuation */
+    "--syn-punct": "#e6e6fa", // [E] DEFAULT_OPERATION_SIGN
+    "--syn-bracket": "#f9faf4", // [E] DEFAULT_BRACES, DEFAULT_BRACKETS, DEFAULT_PARENTHS
+    "--syn-separator": "#cc7832", // [D] DEFAULT_COMMA, DEFAULT_SEMICOLON
+
+    /* Markup */
+    "--syn-tag": "#e8bf6a", // [D] HTML_TAG_NAME, XML_TAG_NAME
+    "--syn-attribute": "#bababa" // [D] HTML_ATTRIBUTE_NAME, XML_ATTRIBUTE_NAME
+  }
+}

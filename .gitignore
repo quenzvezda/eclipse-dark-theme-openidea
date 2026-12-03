@@ -1,0 +1,9 @@
+# Packages and signing keys
+*.oiplugin
+*.key
+
+# IDE state of the sample project
+.openidea/
+.idea/
+samples/**/bin/
+samples/**/obj/

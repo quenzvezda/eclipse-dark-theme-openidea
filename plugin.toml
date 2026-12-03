@@ -1,0 +1,14 @@
+# A theme plugin is data only: no `wasm`, no capabilities, nothing to compile.
+id = "quenzvezda.eclipse-dark-theme"
+name = "Eclipse Dark Theme"
+version = "1.0.0"
+description = "The Eclipse Dark Theme editor colour scheme by Hannes Schneidermayer, ported from IntelliJ IDEA. Keeps the Islands Dark UI."
+authors = ["Hannes Schneidermayer (original IntelliJ colour scheme)", "quenzvezda (OpenIDEA port)"]
+license = "GPL-3.0-only"
+categories = ["themes"]
+change-notes = "1.0.0 — first release: port of the Eclipse Dark Theme colour scheme 1.5 (upstream commit 7902e6d)."
+engines.openidea = "^1.0"
+
+[[contributes.themes]]
+path = "themes/eclipse-dark.theme.json"
+editor-scheme = "themes/eclipse-dark.scheme.json"

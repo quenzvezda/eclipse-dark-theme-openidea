@@ -1,0 +1,10 @@
+{
+  "name": "Main",
+  "maxItems": 1000,
+  "open": true,
+  "owner": null,
+  "items": [
+    { "label": "Bolts", "price": 0.25, "tags": ["metal", "small"] },
+    { "label": "Nuts \"M6\"", "price": 0.1, "tags": [] }
+  ]
+}

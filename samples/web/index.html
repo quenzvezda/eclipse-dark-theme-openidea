@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Inventory &amp; Stock</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="dark">
+    <!-- The inventory table -->
+    <main id="inventory" data-max-items="1000">
+      <h1>Inventory</h1>
+      <table>
+        <tr><th scope="col">Item</th><th scope="col">Quantity</th></tr>
+        <tr><td>Bolts</td><td>120</td></tr>
+      </table>
+      <button type="button" disabled>Add</button>
+    </main>
+    <script type="module">
+      import { Inventory } from "./inventory.js";
+      const inventory = new Inventory("Main");
+      document.title = inventory.name;
+    </script>
+  </body>
+</html>

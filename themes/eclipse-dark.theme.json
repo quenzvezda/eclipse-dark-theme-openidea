@@ -1,0 +1,10 @@
+// Eclipse Dark Theme: UI theme.
+// The upstream project is an editor colour scheme only, so the UI stays Islands Dark:
+// every token left out here keeps the built-in dark value. The editor colours are in
+// eclipse-dark.scheme.json.
+{
+  "id": "eclipse-dark",
+  "name": "Eclipse Dark Theme",
+  "kind": "dark",
+  "tokens": {}
+}

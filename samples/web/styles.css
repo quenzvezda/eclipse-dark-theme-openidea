@@ -1,0 +1,24 @@
+/* Inventory page styles */
+@import url("reset.css");
+
+:root {
+  --accent: #1290c3;
+  --gap: 8px;
+}
+
+body.dark {
+  margin: 0;
+  font: 14px/1.5 "Inter", sans-serif;
+  background-color: rgb(43 43 43);
+}
+
+#inventory > table th[scope="col"]:hover {
+  color: var(--accent) !important;
+  padding: calc(var(--gap) * 2) 0;
+}
+
+@media (max-width: 600px) {
+  main {
+    display: none;
+  }
+}
