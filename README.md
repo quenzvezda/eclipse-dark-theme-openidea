@@ -9,6 +9,27 @@ The editor shows the scheme as IntelliJ IDEA does, on its Darcula base (`#2b2b2b
 its semantic colours: interfaces, abstract classes, enums, type parameters, static and
 constant fields, parameters, local variables, method declarations and calls.
 
+![Java in OpenIDEA with the Eclipse Dark Theme](https://raw.githubusercontent.com/quenzvezda/eclipse-dark-theme-openidea/main/docs/screenshots/java-1.png)
+
+## Examples
+
+Screenshots from OpenIDEA 0.1.57 with the files in [`samples/`](samples), language servers
+running (jdtls, Roslyn, typescript-language-server).
+
+| Java: interface, enum, record, static members | TypeScript |
+|---|---|
+| ![Java](https://raw.githubusercontent.com/quenzvezda/eclipse-dark-theme-openidea/main/docs/screenshots/java-2.png) | ![TypeScript](https://raw.githubusercontent.com/quenzvezda/eclipse-dark-theme-openidea/main/docs/screenshots/typescript.png) |
+| **JavaScript** | **C#** |
+| ![JavaScript](https://raw.githubusercontent.com/quenzvezda/eclipse-dark-theme-openidea/main/docs/screenshots/javascript.png) | ![C#](https://raw.githubusercontent.com/quenzvezda/eclipse-dark-theme-openidea/main/docs/screenshots/csharp.png) |
+| **HTML** | **CSS** |
+| ![HTML](https://raw.githubusercontent.com/quenzvezda/eclipse-dark-theme-openidea/main/docs/screenshots/html.png) | ![CSS](https://raw.githubusercontent.com/quenzvezda/eclipse-dark-theme-openidea/main/docs/screenshots/css.png) |
+| **JSON** | **Settings › Plugins** |
+| ![JSON](https://raw.githubusercontent.com/quenzvezda/eclipse-dark-theme-openidea/main/docs/screenshots/json.png) | ![Settings › Plugins](https://raw.githubusercontent.com/quenzvezda/eclipse-dark-theme-openidea/main/docs/screenshots/settings-plugins.png) |
+
+The semantic colours (interface, enum, static, parameter) need the language server; the
+colours are the same as in IntelliJ IDEA with this scheme, apart from the differences
+listed [below](#what-differs-from-intellij-idea).
+
 A theme plugin is data only: no code, no WebAssembly, no capabilities.
 
 ```
@@ -55,16 +76,6 @@ OpenIDEA has no separate colour for some of the scheme's attributes. The main di
 - In C#, OpenIDEA shows fields as local variables, method declarations as calls and
   interfaces as classes.
 - TODO comments use the colour set in Settings › Editor › TODO.
-
-## Screenshots
-
-Taken in OpenIDEA 0.1.57 with the files in `samples/`:
-[Java](docs/screenshots/java.png), [C#](docs/screenshots/csharp.png),
-[TypeScript](docs/screenshots/typescript.png), [JavaScript](docs/screenshots/javascript.png),
-[HTML](docs/screenshots/html.png), [CSS](docs/screenshots/css.png),
-[JSON](docs/screenshots/json.png), [Settings › Plugins](docs/screenshots/settings-plugins.png).
-
-![Java](docs/screenshots/java.png)
 - Comments, keywords and class names are below WCAG AA contrast on `#2b2b2b`, as in the
   original scheme.
 
