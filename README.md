@@ -1,61 +1,107 @@
 # Eclipse Dark Theme for OpenIDEA
 
-An [OpenIDEA](https://github.com/l0ng-ai/openidea) theme plugin with the **Eclipse Dark Theme**
-editor colour scheme, ported from the IntelliJ IDEA scheme by Hannes Schneidermayer
+The **Eclipse Dark Theme** editor colour scheme for [OpenIDEA](https://github.com/l0ng-ai/openidea),
+ported from the IntelliJ IDEA scheme by Hannes Schneidermayer
 ([intellij-color-scheme-eclipse-dark-theme](https://github.com/schneidermayer/intellij-color-scheme-eclipse-dark-theme)).
 
-It changes the editor colours only: the rest of the IDE keeps OpenIDEA's Islands Dark look.
-The editor shows the scheme as IntelliJ IDEA does, on its Darcula base (`#2b2b2b`), including
-its semantic colours: interfaces, abstract classes, enums, type parameters, static and
-constant fields, parameters, local variables, method declarations and calls.
+It changes the editor only: the rest of the IDE keeps OpenIDEA's Islands Dark look. The editor
+shows the scheme as IntelliJ IDEA does, on its Darcula base, with its semantic colours for
+interfaces, abstract classes, enums, type parameters, static and constant fields, parameters,
+local variables, and method declarations and calls.
 
-![Java in OpenIDEA with the Eclipse Dark Theme](https://raw.githubusercontent.com/quenzvezda/eclipse-dark-theme-openidea/main/docs/screenshots/java-1.png)
-
-## Examples
-
-Screenshots from OpenIDEA 0.1.57 with the files in [`samples/`](samples), language servers
-running (jdtls, Roslyn, typescript-language-server).
-
-| Java: interface, enum, record, static members | TypeScript |
-|---|---|
-| ![Java](https://raw.githubusercontent.com/quenzvezda/eclipse-dark-theme-openidea/main/docs/screenshots/java-2.png) | ![TypeScript](https://raw.githubusercontent.com/quenzvezda/eclipse-dark-theme-openidea/main/docs/screenshots/typescript.png) |
-| **JavaScript** | **C#** |
-| ![JavaScript](https://raw.githubusercontent.com/quenzvezda/eclipse-dark-theme-openidea/main/docs/screenshots/javascript.png) | ![C#](https://raw.githubusercontent.com/quenzvezda/eclipse-dark-theme-openidea/main/docs/screenshots/csharp.png) |
-| **HTML** | **CSS** |
-| ![HTML](https://raw.githubusercontent.com/quenzvezda/eclipse-dark-theme-openidea/main/docs/screenshots/html.png) | ![CSS](https://raw.githubusercontent.com/quenzvezda/eclipse-dark-theme-openidea/main/docs/screenshots/css.png) |
-| **JSON** | **Settings › Plugins** |
-| ![JSON](https://raw.githubusercontent.com/quenzvezda/eclipse-dark-theme-openidea/main/docs/screenshots/json.png) | ![Settings › Plugins](https://raw.githubusercontent.com/quenzvezda/eclipse-dark-theme-openidea/main/docs/screenshots/settings-plugins.png) |
-
-The semantic colours (interface, enum, static, parameter) need the language server; the
-colours are the same as in IntelliJ IDEA with this scheme, apart from the differences
-listed [below](#what-differs-from-intellij-idea).
-
-A theme plugin is data only: no code, no WebAssembly, no capabilities.
-
-```
-eclipse-dark-theme-openidea/
-├─ plugin.toml                       # manifest
-├─ themes/
-│  ├─ eclipse-dark.theme.json        # UI theme: kind "dark", Islands Dark tokens kept
-│  └─ eclipse-dark.scheme.json       # editor colour scheme, each value commented with its IntelliJ key
-├─ docs/MAPPING.md                   # every IntelliJ attribute and what became of it
-├─ samples/                          # Java, C#, JavaScript, TypeScript, HTML, CSS, JSON test files
-└─ upstream/                         # the unmodified IntelliJ scheme, for reference
-```
+![Java in OpenIDEA with the Eclipse Dark Theme](docs/screenshots/java-1.png)
 
 ## Install
 
-From the marketplace (once listed): **Settings › Plugins › Available**, search for
-*Eclipse Dark Theme*.
+From the marketplace (once listed): **Settings › Plugins › Marketplace**, search for
+*Eclipse Dark Theme*, and install it.
 
-From a package or the source folder:
+From a release package or this folder: **Settings › Plugins**, gear menu ›
+**Install Plugin from Package File…** and pick the `.oiplugin` from the
+[releases](https://github.com/quenzvezda/eclipse-dark-theme-openidea/releases), or
+**Install Plugin from Disk…** and pick this folder.
 
-1. **Settings › Plugins**, gear menu › **Install Plugin from Disk…**, and pick this folder
-   (or **Install Plugin from Package File…** and pick the `.oiplugin`).
-2. Choose **Eclipse Dark Theme** in **Settings › Appearance › Theme**, or press **Apply**
-   next to it in Settings › Plugins.
+Then, in **Settings › Plugins › Installed**, select *Eclipse Dark Theme* and press **Apply**
+next to the theme. **Use Default Theme** in the same place goes back to the built-in theme.
 
-**Use Default Theme** in Settings › Plugins goes back to the built-in theme.
+## Palette
+
+| Element | Colour | Element | Colour |
+|---|---|---|---|
+| Background | `#2b2b2b` | Text | `#a9b7c6` |
+| Keyword (bold) | `#cc6c1d` | String | `#17c6a3` |
+| Number | `#6897bb` | Comment | `#808080` |
+| Class | `#1290c3` | Interface | `#80f2f6` |
+| Abstract class | `#3eabe6` | Enum (italic) | `#cc81ba` |
+| Type parameter | `#bfa4a4` | Annotation (italic) | `#a0a0a0` |
+| Method declaration | `#1eb540` | Method call | `#a7ec21` |
+| Local variable | `#f2f250` | Parameter | `#79abff` |
+| Field | `#66e1f8` | Static field, constant (bold italic) | `#8ddaf8` |
+| Operator | `#e6e6fa` | Brackets | `#f9faf4` |
+| Javadoc tag (bold italic) | `#8e8070` | HTML tag / attribute | `#e8bf6a` / `#bababa` |
+
+Every value, and where it comes from, is in [docs/MAPPING.md](docs/MAPPING.md).
+
+## Examples
+
+OpenIDEA 0.1.57 with the files in [`samples/`](samples) and their language servers running
+(jdtls, Roslyn, typescript-language-server).
+
+<details>
+<summary><b>Java</b>: interface, enum, record, static members</summary>
+
+![Java: interface, enum, record, static members](docs/screenshots/java-2.png)
+
+</details>
+
+<details>
+<summary><b>TypeScript</b></summary>
+
+![TypeScript](docs/screenshots/typescript.png)
+
+</details>
+
+<details>
+<summary><b>JavaScript</b></summary>
+
+![JavaScript](docs/screenshots/javascript.png)
+
+</details>
+
+<details>
+<summary><b>C#</b></summary>
+
+![C#](docs/screenshots/csharp.png)
+
+</details>
+
+<details>
+<summary><b>HTML</b></summary>
+
+![HTML](docs/screenshots/html.png)
+
+</details>
+
+<details>
+<summary><b>CSS</b></summary>
+
+![CSS](docs/screenshots/css.png)
+
+</details>
+
+<details>
+<summary><b>JSON</b></summary>
+
+![JSON](docs/screenshots/json.png)
+
+</details>
+
+<details>
+<summary><b>Settings › Plugins</b></summary>
+
+![Settings › Plugins](docs/screenshots/settings-plugins.png)
+
+</details>
 
 ## What differs from IntelliJ IDEA
 
@@ -84,9 +130,23 @@ The scheme uses editor tokens beyond the documented token reference (for example
 
 ## Develop
 
+A theme plugin is data only: no code, no WebAssembly, no capabilities.
+
+```
+eclipse-dark-theme-openidea/
+├─ plugin.toml                       # manifest
+├─ themes/
+│  ├─ eclipse-dark.theme.json        # UI theme: kind "dark", Islands Dark tokens kept
+│  └─ eclipse-dark.scheme.json       # editor colour scheme, each value commented with its IntelliJ key
+├─ docs/                             # MAPPING.md and the screenshots
+├─ samples/                          # Java, C#, JavaScript, TypeScript, HTML, CSS, JSON test files
+└─ upstream/                         # the unmodified IntelliJ scheme, for reference
+```
+
 Put (or link) this folder in `<project>/.openidea/plugins/` of an open project, for example
-the `samples` folder, to load it as a *dev* plugin; **Reload** in Settings › Plugins picks up
-edits. Check the package as installing would:
+the `samples` folder, to load it as a *dev* plugin. **Reload** in Settings › Plugins picks up
+edits; press **Use Default Theme** and **Apply** again afterwards, as the reload leaves the
+editor on the built-in colours. Check the package as installing would:
 
 ```sh
 openidea-plugin check .
